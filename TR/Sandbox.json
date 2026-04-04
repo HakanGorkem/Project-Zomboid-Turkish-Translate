@@ -1,0 +1,41 @@
+{
+    "HEADER_Sandbox_EN_69charger": "3631989559",
+    "Sandbox_DAMN_AllowPro440Spawns": "'69 Dodge Charger 440 Pro Touring araçlarının çıkmasını etkinleştir",
+
+    "HEADER_Sandbox_EN_81deloreanDMC12": "3253385114",
+    "Sandbox_DAMN_Spawns": "KI5 | Garantili Araç Çıkışları",
+    "Sandbox_DAMN_AllowGreatScottSpawns": "'81 DeLorean DMC-12 araçlarının çıkmasını etkinleştir",
+
+    "HEADER_Sandbox_EN_damnlib": "3171167894",
+    "Sandbox_DAMN_Options": "damnlib | Seçenekler",
+    "Sandbox_DAMN_AllowVanillaVehicleDismantling": "Vanilla araç parçalarının geri dönüştürülmesini etkinleştir",
+    "Sandbox_DAMN_AllowVanillaWorldItemDismantling": "Ev pencereleri ve aynalarının geri dönüştürülmesini etkinleştir",
+
+    "HEADER_Sandbox_EN_93fordElgin": "2969343830",
+    "Sandbox_StreetSweeper": "KI5 | '93 Ford CF-8000 Elgin Yol Temizleme Aracı",
+    "Sandbox_StreetSweeper_AllowItems": "Eşyaları süpür",
+    "Sandbox_StreetSweeper_AllowCorpses": "Cesetleri süpür",
+    "Sandbox_StreetSweeper_AllowTiles": "Beyaz listedeki döşemeleri kaldır",
+    "Sandbox_StreetSweeper_SpriteWhitelist": "Kaldırılacak sprite listesi (a;b;c)",
+    "Sandbox_StreetSweeper_SpriteWhitelist_tooltip": "Tam sprite adlarını veya tilepack başlangıçlarını listeleyebilirsin. ; ile ayır.",
+    "Sandbox_StreetSweeper_AllowBlood": "Kanı temizle",
+    "Sandbox_StreetSweeper_AllowAshes": "Külleri süpür",
+    "Sandbox_StreetSweeper_AllowGrime": "Kirleri temizle",
+    "Sandbox_StreetSweeper_AllowUserAutoDelete": "Normal kullanıcıların otomatik silmesine izin ver",
+    "Sandbox_StreetSweeper_AllowUserAutoDelete_tooltip": "UYARI: Eşyalar ve cesetler kalıcı olarak silinir. Bu özellik kötüye kullanım açısından risklidir, bu yüzden varsayılan olarak kapalıdır.",
+
+    "HEADER_Sandbox_EN_49powerWagon": "2900580391",
+    "Sandbox_DAMN_AllowPowerChadSpawns": "'49 Dodge Power Wagon araçlarının çıkmasını etkinleştir",
+
+    "HEADER_Sandbox_EN_97bushmaster": "2897390033",
+    "Sandbox_DAMN_AllowBushmasterSpawns": "'97 ADI Bushmaster araçlarının çıkmasını etkinleştir",
+
+    "HEADER_Sandbox_EN_80manKat1": "3248388837",
+    "Sandbox_DAMN_AllowManlyMANSpawns": "'80 MAN KAT1 araçlarının çıkmasını etkinleştir",
+
+    "HEADER_Sandbox_EN_87fordB700": "3110911330",
+    "Sandbox_DAMN_AllowMrBusSpawns": "'87 Ford B700 araçlarının çıkmasını etkinleştir",
+    "Sandbox_DAMN_AllowChonkerSpawns": "'87 Ford F700 SWAT araçlarının çıkmasını etkinleştir",
+    "Sandbox_DAMN_AllowCashcowSpawns": "'87 Ford F700 Zırhlı Araçlarının çıkmasını etkinleştir",
+    "Sandbox_DAMN_AllowMcBoxySpawns": "'87 Ford F700 Kutu Kamyonlarının çıkmasını etkinleştir"
+}

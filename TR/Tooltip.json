@@ -1,0 +1,47 @@
+{
+    "HEADER_Tooltip_EN_damnlib": "3171167894",
+
+    "Tooltip_item_runFlatTire": "Askeri sınıf lastik. Asla patlamaz ancak durumu düştükçe yol tutuşu azalır.",
+    "Tooltip_item_damnSteelRim": "Lastik üretiminde kullanılan temel jant türü.",
+    "Tooltip_item_damnTireRubber": "Lastik kauçuğu, lastik üretiminde kullanılır. Kauçuğun durumu, üretilen lastiğin durumunu etkiler.",
+    "Tooltip_item_damnTireMount": "Lastik kauçuğunu depolarken yer tasarrufu sağlayan montaj aparatı.",
+    "Tooltip_item_damnGlassPane": "Araç camı üretmek için bistüri ile birlikte kullanılır.",
+    "Tooltip_item_damnHandle": "Araç kapısı üretiminde kullanılır.",
+    "Tooltip_item_damnHinge": "Araç kapısı üretiminde kullanılır.",
+    "Tooltip_item_damnRubberStrip": "Ön cam ve araç kapısı üretiminde kullanılır.",
+    "Tooltip_item_damnSeatFabric": "Araç koltuğu üretiminde kullanılır.",
+    "Tooltip_item_damnSeatFoam": "Araç koltuğu üretiminde kullanılır.",
+    "Tooltip_item_damnSeatFrame": "Araç koltuğu üretiminde kullanılır.",
+
+    "Tooltip_item_damnTireRepairKit": "Yolda lastik tamiri için kullanılan ekipman seti.",
+    "Tooltip_item_damnTireRepairTools": "Lastik tamir setinin ana aracı. Lastikleri onarmak için kauçuk solüsyonu ve tamir şeritleri gerektirir.",
+    "Tooltip_item_damnTireRepairSolution": "Lastik tamir setinin üç bileşeninden biri. Lastikleri onarmak için tamir aracı ve tamir şeritleri gerektirir.",
+    "Tooltip_item_damnTireRepairStrips": "Lastik tamir setinin üç bileşeninden biri. Lastikleri onarmak için tamir aracı ve kauçuk solüsyonu gerektirir.",
+
+    "Tooltip_item_damnPlasticWeldingKit": "Plastik parça tamiri için kullanılan ekipman seti.",
+    "Tooltip_item_damnPlasticWeldingGun": "Plastik kaynak setinin ana aracı. Kullanım için pil ve kaynak zımbaları gerektirir.",
+    "Tooltip_item_damnPlasticWeldingStaples": "Plastik kaynak setinin bileşenlerinden biri. Plastik parça tamiri için pilli kaynak tabancası gerektirir.",
+
+    "Tooltip_item_damnmoldBox": "Alçı kalıplar için kullanılan ahşap kutu.",
+    "Tooltip_item_damngenericMold": "İçinde plastik parça bulunan alçı dolu ahşap kutu.",
+    "Tooltip_item_damngenericNegativeMold": "Strafor macunu ile yeni plastik parçalar üretmek için kullanılabilen negatif alçı kalıbı.",
+    "Tooltip_item_damngenericFilledMold": "Strafor macunu ile doldurulmuş alçı kalıbı.",
+
+    "Tooltip_item_damnacetone": "Strafor macunu üretiminde kullanılan aseton kabı.",
+    "Tooltip_item_damnstyrofoam": "Aseton ile birlikte kullanılarak strafor macunu oluşturulur.",
+    "Tooltip_item_damnstyrofoamPaste": "Kalıplarda yeni plastik parçalar üretmek için kullanılan strafor macunu kabı.",
+
+    "Tooltip_item_damnAutoManual": "Belirli bir araç için üretim şemaları içeren kılavuz.",
+
+    "Tooltip_item_damnSideArmor": "Yan camları koruyan zırh parçaları.",
+    "Tooltip_item_damnWindshieldFrontArmor": "Ön camı koruyan zırh parçaları.",
+    "Tooltip_item_damnWindshieldRearArmor": "Arka camı koruyan zırh parçaları.",
+
+    "Tooltip_item_damnBumperFront": "Farları, kaputu ve motoru temel düzeyde korur.",
+    "Tooltip_item_damnBullbarFront": "Farları, kaputu ve motoru yüksek düzeyde korur.",
+    "Tooltip_item_damnBumperRear": "Arka lambaları, bagaj kapağını ve bagajı temel düzeyde korur.",
+    "Tooltip_item_damnBullbarRear": "Arka lambaları, bagaj kapağını ve bagajı yüksek düzeyde korur.",
+
+    "HEADER_Tooltip_EN_84mercW460": "2805630347",
+    "Tooltip_item_W460onlyMilitary": "Bu parça yalnızca askeri versiyona takılabilir!"
+}
