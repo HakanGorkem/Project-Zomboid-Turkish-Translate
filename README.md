@@ -1,2 +1,2 @@
-# Project-Zomboid-Turkish-Translate
-Project Zomboid Turkish Translate
+# That DAMN Library-Turkish-Translate
+That DAMN Library Turkish Translate
